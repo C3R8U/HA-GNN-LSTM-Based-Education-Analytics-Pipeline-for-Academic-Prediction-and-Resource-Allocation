@@ -1,0 +1,3 @@
+Scenario,Mean_Response_Index,Idle_Rate,Mean_Matching_Score
+Rule-based queue,17.94305408312063,0.5496698205529176,4.633846789706432
+Graph-aware matching,1.0,0.47958977364471034,6.435898319036711
